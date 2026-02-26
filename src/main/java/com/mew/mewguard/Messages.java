@@ -15,6 +15,8 @@ public class Messages {
         EN.put("tool.given", "§a§6[MewGuard]§a Golden hoe given! Use §eLMB§a/§eRMB§a to select region points.");
         EN.put("tool.pos1_set", "§aPoint 1 set: §e(%d, %d, %d)");
         EN.put("tool.pos2_set", "§aPoint 2 set: §e(%d, %d, %d)§a. Selection: §e%d blocks");
+        EN.put("tool.stick_region", "§6[MewGuard]§r Region: §e%s§r (owner: §e%s§r, §e%d§r members)");
+        EN.put("tool.stick_no_region", "§6[MewGuard]§7 This area is not protected.");
         EN.put("login.no_region", "§6[MewGuard]§r You don't have any territories! Create one using a §egolden hoe§r.");
         EN.put("region.created", "§aRegion '%s' created successfully! (%d blocks)");
         EN.put("region.deleted", "§aRegion '%s' deleted.");
@@ -34,6 +36,7 @@ public class Messages {
         EN.put("selection.expanded_up", "§aSelection expanded up by %d. New Y range: §e%d§a to §e%d");
         EN.put("selection.expanded_down", "§aSelection expanded down by %d. New Y range: §e%d§a to §e%d");
         EN.put("selection.vert", "§aSelection expanded to full height: §e%d§a to §e%d");
+        EN.put("selection.cleared", "§aSelection cleared.");
         EN.put("list.header", "§6=== Your Regions ===");
         EN.put("list.entry", "§7  - §e%s §7(%d blocks, %d members)");
         EN.put("list.empty", "§7You have no regions.");
@@ -56,6 +59,8 @@ public class Messages {
         EN.put("help.line10", "§e/g delmember <region> <player> §7- Remove player from region");
         EN.put("help.line11", "§e/g listmember §7- List regions you are member of");
         EN.put("help.line12", "§e/g member <name> §7- Show members of a region");
+        EN.put("help.line13", "§e/g exit §7- Clear current selection");
+        EN.put("help.line14", "§eStick + RMB §7- Check if area belongs to a region");
         EN.put("admin.deleted", "§c[Admin] Region '%s' (owner: %s) deleted.");
         EN.put("admin.list_header", "§6=== All Server Regions ===");
         EN.put("admin.list_entry", "§7  - §e%s §7(owner: %s, %d blocks, %d members)");
@@ -65,6 +70,8 @@ public class Messages {
         RU.put("tool.given", "§a§6[MewGuard]§a Золотая мотыга выдана! Используйте §eЛКМ§a/§eПКМ§a для выделения точек региона.");
         RU.put("tool.pos1_set", "§aТочка 1 установлена: §e(%d, %d, %d)");
         RU.put("tool.pos2_set", "§aТочка 2 установлена: §e(%d, %d, %d)§a. Выделение: §e%d блоков");
+        RU.put("tool.stick_region", "§6[MewGuard]§r Регион: §e%s§r (владелец: §e%s§r, §e%d§r участников)");
+        RU.put("tool.stick_no_region", "§6[MewGuard]§7 Эта зона не защищена.");
         RU.put("login.no_region", "§6[MewGuard]§r У вас нет территорий! Создайте территорию с помощью §eзолотой мотыги§r.");
         RU.put("region.created", "§aРегион '%s' успешно создан! (%d блоков)");
         RU.put("region.deleted", "§aРегион '%s' удалён.");
@@ -84,6 +91,7 @@ public class Messages {
         RU.put("selection.expanded_up", "§aВыделение расширено вверх на %d. Новый диапазон Y: §e%d§a до §e%d");
         RU.put("selection.expanded_down", "§aВыделение расширено вниз на %d. Новый диапазон Y: §e%d§a до §e%d");
         RU.put("selection.vert", "§aВыделение расширено на полную высоту: §e%d§a до §e%d");
+        RU.put("selection.cleared", "§aВыделение очищено.");
         RU.put("list.header", "§6=== Ваши регионы ===");
         RU.put("list.entry", "§7  - §e%s §7(%d блоков, %d участников)");
         RU.put("list.empty", "§7У вас нет регионов.");
@@ -106,6 +114,8 @@ public class Messages {
         RU.put("help.line10", "§e/g delmember <регион> <игрок> §7- Удалить игрока из региона");
         RU.put("help.line11", "§e/g listmember §7- Список регионов, в которых вы участник");
         RU.put("help.line12", "§e/g member <имя> §7- Показать участников региона");
+        RU.put("help.line13", "§e/g exit §7- Очистить текущее выделение");
+        RU.put("help.line14", "§eПалочка + ПКМ §7- Проверить, принадлежит ли зона региону");
         RU.put("admin.deleted", "§c[Админ] Регион '%s' (владелец: %s) удалён.");
         RU.put("admin.list_header", "§6=== Все регионы сервера ===");
         RU.put("admin.list_entry", "§7  - §e%s §7(владелец: %s, %d блоков, %d участников)");

@@ -38,6 +38,7 @@ public class CommandHandler {
                 .then(Commands.argument("amount", IntegerArgumentType.integer(1))
                     .executes(CommandHandler::expandDown)))
             .then(Commands.literal("vert").executes(CommandHandler::expandVert))
+            .then(Commands.literal("exit").executes(CommandHandler::exitSelection))
             .then(Commands.literal("add")
                 .then(Commands.argument("name", StringArgumentType.word())
                     .executes(CommandHandler::addRegion)))
@@ -77,11 +78,23 @@ public class CommandHandler {
         return 1;
     }
 
+    // /g exit — clear selection and stop particles
+    private static int exitSelection(CommandContext<CommandSourceStack> ctx) throws CommandSyntaxException {
+        ServerPlayer player = ctx.getSource().getPlayerOrException();
+        if (SelectionManager.hasCompleteSelection(player.getUUID()) || SelectionManager.getSelection(player.getUUID()) != null) {
+            SelectionManager.clearSelection(player.getUUID());
+            Messages.sendChat(player, "selection.cleared");
+        } else {
+            Messages.sendChat(player, "region.no_selection");
+        }
+        return 1;
+    }
+
     // 1. /g help
     private static int help(CommandContext<CommandSourceStack> ctx) throws CommandSyntaxException {
         ServerPlayer player = ctx.getSource().getPlayerOrException();
         Messages.sendChat(player, "help.header");
-        for (int i = 1; i <= 12; i++) {
+        for (int i = 1; i <= 14; i++) {
             Messages.sendChat(player, "help.line" + i);
         }
         return 1;
